@@ -25,7 +25,7 @@ export default function Home() {
         <HowItWorks />
         <WhyOngoCare />
         <Testimonials />
-        <Resources />
+        {/* <Resources /> */}
         <ForBusiness />
         <FAQ />
         <FinalCTA />
