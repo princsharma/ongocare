@@ -21,7 +21,7 @@ export default function Home() {
         <Hero />
         <TrustStrip />
         <FeaturedServices />
-        <ServicesGrid />
+        {/* <ServicesGrid /> */}
         <HowItWorks />
         <WhyOngoCare />
         <Testimonials />
