@@ -27,7 +27,7 @@ export function Navbar() {
             Log in
           </a>
           <a href="/#consult" className="btn-cta btn-cta--sm">
-            Free consult
+            GET STARTED
           </a>
           <button
             type="button"

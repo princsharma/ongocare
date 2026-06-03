@@ -1,12 +1,6 @@
-"use client";
-
-import { useState } from "react";
-import { Plus, Minus } from "lucide-react";
-import { FAQ_ITEMS } from "@/lib/constants";
+import { FaqAccordion } from "@/components/faq/faq-accordion";
 
 export function FAQ() {
-  const [open, setOpen] = useState<number | null>(0);
-
   return (
     <section className="landing-section" id="faq">
       <div className="landing-container" style={{ maxWidth: "720px" }}>
@@ -18,25 +12,7 @@ export function FAQ() {
           </p>
         </div>
 
-        <div>
-          {FAQ_ITEMS.map((item, idx) => {
-            const isOpen = open === idx;
-            return (
-              <div key={item.q} className="faq-item">
-                <button
-                  type="button"
-                  className="faq-item__btn"
-                  onClick={() => setOpen(isOpen ? null : idx)}
-                  aria-expanded={isOpen}
-                >
-                  {item.q}
-                  {isOpen ? <Minus size={20} color="var(--primary)" /> : <Plus size={20} color="var(--primary)" />}
-                </button>
-                {isOpen && <p className="faq-item__answer">{item.a}</p>}
-              </div>
-            );
-          })}
-        </div>
+        <FaqAccordion />
 
         <div className="inline-cta" style={{ marginTop: "2rem" }}>
           <p style={{ margin: 0, fontWeight: 600, color: "var(--secondary)" }}>Still unsure?</p>

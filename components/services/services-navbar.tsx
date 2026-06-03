@@ -42,7 +42,7 @@ export function ServicesNavbar() {
             href="/#consult"
             className="hidden rounded-full bg-[#316fd4] px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-[#316fd4]/30 hover:bg-[#2859b8] sm:inline-flex"
           >
-            Free consult
+            GET STARTED
           </Link>
           <button
             type="button"
@@ -72,7 +72,7 @@ export function ServicesNavbar() {
             className="mt-2 flex w-full justify-center rounded-full bg-[#316fd4] px-5 py-3 font-bold text-white"
             onClick={() => setOpen(false)}
           >
-            Free consult
+            GET STARTED
           </Link>
         </nav>
       )}

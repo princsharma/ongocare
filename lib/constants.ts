@@ -1,9 +1,8 @@
 export const NAV_LINKS = [
   { label: "Services", href: "/services" },
   { label: "How it works", href: "/#how-it-works" },
-  { label: "Why us", href: "/#why-us" },
-  { label: "Resources", href: "/#resources" },
-  { label: "FAQ", href: "/#faq" },
+  { label: "FAQ", href: "/faq" },
+  { label: "Contact us", href: "/contact" },
 ] as const;
 
 export const SERVICES = [
@@ -306,7 +305,7 @@ export const FOOTER_LINKS = {
     { label: "Health Blog", href: "#resources" },
     { label: "Weight Loss 101", href: "#" },
     { label: "Longevity 101", href: "#" },
-    { label: "FAQ", href: "#faq" },
+    { label: "FAQ", href: "/faq" },
     { label: "How it works", href: "#how-it-works" },
   ],
   company: [
@@ -314,6 +313,6 @@ export const FOOTER_LINKS = {
     { label: "Our doctors", href: "#" },
     { label: "For business", href: "#business" },
     { label: "State services", href: "#states" },
-    { label: "Contact", href: "#" },
+    { label: "Contact", href: "/contact" },
   ],
 } as const;
