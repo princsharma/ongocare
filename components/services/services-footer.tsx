@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FOOTER_LINKS, SCHEDULE_FORM_URL } from "@/lib/constants";
+import { FOOTER_LINKS } from "@/lib/constants";
 
 export function ServicesFooter() {
   return (
@@ -23,13 +23,7 @@ export function ServicesFooter() {
             <ul className="mt-3 flex flex-col gap-2">
               {col.links.map((l) => (
                 <li key={l.label}>
-                  <Link
-                    href={l.href}
-                    className="hover:text-white"
-                    {...(l.href === SCHEDULE_FORM_URL
-                      ? { target: "_blank", rel: "noopener noreferrer" }
-                      : {})}
-                  >
+                  <Link href={l.href} className="hover:text-white">
                     {l.label}
                   </Link>
                 </li>

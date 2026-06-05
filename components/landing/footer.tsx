@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { FOOTER_LINKS, SCHEDULE_FORM_URL } from "@/lib/constants";
+import { FOOTER_LINKS } from "@/lib/constants";
 
 export function Footer() {
   return (
@@ -44,14 +44,7 @@ export function Footer() {
             <ul style={{ listStyle: "none", padding: 0, margin: 0, display: "flex", flexDirection: "column", gap: "0.5rem" }}>
               {FOOTER_LINKS.company.map((l) => (
                 <li key={l.label}>
-                  <Link
-                    href={l.href}
-                    {...(l.href === SCHEDULE_FORM_URL
-                      ? { target: "_blank", rel: "noopener noreferrer" }
-                      : {})}
-                  >
-                    {l.label}
-                  </Link>
+                  <Link href={l.href}>{l.label}</Link>
                 </li>
               ))}
             </ul>
