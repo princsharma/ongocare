@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { STATES } from "@/lib/constants";
+import { STATES, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 export function StateCoverage() {
   const [selected, setSelected] = useState<string | null>(null);
@@ -33,7 +33,12 @@ export function StateCoverage() {
           <p style={{ marginTop: "1.5rem", fontSize: "0.9375rem", color: "var(--text-muted)" }}>
             Services in <strong style={{ color: "var(--secondary)" }}>{selected}</strong> are
             confirmed during your free consult.{" "}
-            <a href="#consult" className="btn-link">
+            <a
+              href={SCHEDULE_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-link"
+            >
               Check availability →
             </a>
           </p>

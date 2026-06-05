@@ -1,3 +1,5 @@
+import { SCHEDULE_FORM_URL } from "@/lib/constants";
+
 export function FinalCTA() {
   return (
     <section className="cta-band" id="consult">
@@ -8,7 +10,12 @@ export function FinalCTA() {
           right for you — no commitment, no insurance, no waiting room.
         </p>
         <div style={{ display: "flex", flexWrap: "wrap", gap: "0.75rem", justifyContent: "center", marginTop: "2rem" }}>
-          <a href="#consult" className="btn-cta btn-cta--lg">
+          <a
+            href={SCHEDULE_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-cta btn-cta--lg"
+          >
             Book my free consult
           </a>
           <a href="#services" className="btn-ghost">

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
-import { FAQ_ITEMS } from "@/lib/constants";
+import { FAQ_ITEMS, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 export function FAQ() {
   const [open, setOpen] = useState<number | null>(0);
@@ -40,7 +40,12 @@ export function FAQ() {
 
         <div className="inline-cta" style={{ marginTop: "2rem" }}>
           <p style={{ margin: 0, fontWeight: 600, color: "var(--secondary)" }}>Still unsure?</p>
-          <a href="#consult" className="btn-cta btn-cta--sm">
+          <a
+            href={SCHEDULE_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-cta btn-cta--sm"
+          >
             Talk to a provider — free
           </a>
         </div>

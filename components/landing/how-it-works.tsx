@@ -1,4 +1,4 @@
-import { HOW_IT_WORKS } from "@/lib/constants";
+import { HOW_IT_WORKS, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 export function HowItWorks() {
   return (
@@ -21,7 +21,13 @@ export function HowItWorks() {
           ))}
         </div>
 
-        <a href="#consult" className="btn-cta" style={{ marginTop: "2rem" }}>
+        <a
+          href={SCHEDULE_FORM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn-cta"
+          style={{ marginTop: "2rem" }}
+        >
           Start with a free consult
         </a>
       </div>

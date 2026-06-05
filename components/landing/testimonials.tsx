@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
-import { TESTIMONIALS } from "@/lib/constants";
+import { TESTIMONIALS, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 export function Testimonials() {
   const [i, setI] = useState(0);
@@ -43,7 +43,13 @@ export function Testimonials() {
           </div>
         </div>
 
-        <a href="#consult" className="btn-cta" style={{ marginTop: "2rem" }}>
+        <a
+          href={SCHEDULE_FORM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="btn-cta"
+          style={{ marginTop: "2rem" }}
+        >
           Join 50,000+ patients — free consult
         </a>
       </div>

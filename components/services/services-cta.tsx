@@ -1,5 +1,5 @@
-import Link from "next/link";
 import { ArrowRight } from "lucide-react";
+import { SCHEDULE_FORM_URL } from "@/lib/constants";
 
 export function ServicesCta() {
   return (
@@ -16,19 +16,21 @@ export function ServicesCta() {
           waiting room.
         </p>
         <div className="mt-10 flex flex-wrap justify-center gap-3">
-          <Link
-            href="/#consult"
+          <a
+            href={SCHEDULE_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-white px-8 py-3.5 text-base font-bold text-[#132b6d] shadow-lg hover:-translate-y-0.5"
           >
             Book my free consult
             <ArrowRight size={18} />
-          </Link>
-          <Link
-            href="/#catalog"
+          </a>
+          <a
+            href="#catalog"
             className="inline-flex items-center rounded-full border-2 border-white/40 px-7 py-3.5 text-base font-semibold text-white hover:bg-white/10"
           >
             Browse all services
-          </Link>
+          </a>
         </div>
       </div>
     </section>

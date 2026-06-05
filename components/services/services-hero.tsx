@@ -1,10 +1,10 @@
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, ChevronRight } from "lucide-react";
-import { SERVICES } from "@/lib/constants";
+import { SERVICES, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 const HERO_IMG =
-  "https://images.unsplash.com/photo-1666214280379-1b47e0e8d739?auto=format&fit=crop&w=1600&q=80";
+  "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1600&q=85";
 
 export function ServicesHero() {
   return (
@@ -44,13 +44,15 @@ export function ServicesHero() {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
-            <Link
-              href="/#consult"
+            <a
+              href={SCHEDULE_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center gap-2 rounded-full bg-white px-7 py-3.5 text-base font-bold text-[#132b6d] shadow-lg shadow-black/20 transition-transform hover:-translate-y-0.5"
             >
               Get a free consult
               <ArrowRight size={18} />
-            </Link>
+            </a>
             <a
               href="#catalog"
               className="inline-flex items-center rounded-full border-2 border-white/40 px-6 py-3.5 text-base font-semibold text-white transition-colors hover:bg-white/10"

@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
-import { NAV_LINKS } from "@/lib/constants";
+import { NAV_LINKS, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 export function Navbar() {
   const [open, setOpen] = useState(false);
@@ -23,10 +23,15 @@ export function Navbar() {
         </nav>
 
         <div style={{ display: "flex", alignItems: "center", gap: "0.75rem" }}>
-          <a href="#" className="nav-login">
+          {/* <a href="" className="nav-login">
             Log in
-          </a>
-          <a href="/#consult" className="btn-cta btn-cta--sm">
+          </a> */}
+          <a
+            href={SCHEDULE_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-cta btn-cta--sm"
+          >
             Free consult
           </a>
           <button

@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { ArrowRight, Shield, MapPin, Clock } from "lucide-react";
+import { SCHEDULE_FORM_URL } from "@/lib/constants";
 
 const HERO_IMG =
   "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=85";
@@ -22,7 +23,12 @@ export function Hero() {
           </p>
 
           <div className="hero__actions">
-            <a href="/#consult" className="btn-cta btn-cta--lg">
+            <a
+              href={SCHEDULE_FORM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-cta btn-cta--lg"
+            >
               Get a free consult
               <ArrowRight size={20} aria-hidden />
             </a>
@@ -63,7 +69,12 @@ export function Hero() {
                   Average patient rating
                 </div>
               </div>
-              <a href="/#consult" className="btn-cta btn-cta--sm">
+              <a
+                href={SCHEDULE_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-cta btn-cta--sm"
+              >
                 Start free
               </a>
             </div>

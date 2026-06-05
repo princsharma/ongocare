@@ -11,7 +11,7 @@ import {
   ArrowRight,
   type LucideIcon,
 } from "lucide-react";
-import { SERVICES } from "@/lib/constants";
+import { SERVICES, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 const icons: Record<string, LucideIcon> = {
   Scale,
@@ -60,7 +60,12 @@ export function ServicesGrid() {
           <Link href="/services" className="btn-ghost" style={{ fontWeight: 600 }}>
             View all services
           </Link>
-          <a href="/#consult" className="btn-cta btn-cta--sm">
+          <a
+            href={SCHEDULE_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-cta btn-cta--sm"
+          >
             Book a free consult — takes 5 min
           </a>
         </div>

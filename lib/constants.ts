@@ -1,3 +1,6 @@
+export const SCHEDULE_FORM_URL =
+  "https://ongocare.videovisitmd.com/f/vshop-schedule?straitTo=schedule";
+
 export const NAV_LINKS = [
   { label: "Services", href: "/services" },
   { label: "How it works", href: "/#how-it-works" },
@@ -169,7 +172,7 @@ export const FEATURED_SERVICES = [
     description:
       "Semaglutide and tirzepatide — the same medications behind Ozempic, Wegovy, and Zepbound — prescribed online with full provider support.",
     stat: "Patients lose an average of 15% of body weight at 24 weeks.",
-    href: "#consult",
+    href: "/services#weight-loss",
     tag: "Most popular",
   },
   {
@@ -177,7 +180,7 @@ export const FEATURED_SERVICES = [
     description:
       "Restore cellular energy, improve mental clarity, and support healthy aging with NAD+ injections or nasal spray — no IV required.",
     stat: null,
-    href: "#consult",
+    href: "/services#longevity",
     tag: null,
   },
   {
@@ -185,7 +188,7 @@ export const FEATURED_SERVICES = [
     description:
       "Clinically supervised TRT for men experiencing low energy, low libido, or declining performance. Full hormone panel included.",
     stat: null,
-    href: "#consult",
+    href: "/services#sexual-health-men",
     tag: null,
   },
   {
@@ -193,7 +196,7 @@ export const FEATURED_SERVICES = [
     description:
       "Get a legitimate ESA letter from a licensed mental health professional — accepted by landlords and housing providers nationwide.",
     stat: null,
-    href: "#consult",
+    href: "/services#esa-letter",
     tag: null,
   },
 ] as const;
@@ -314,6 +317,6 @@ export const FOOTER_LINKS = {
     { label: "Our doctors", href: "#" },
     { label: "For business", href: "#business" },
     { label: "State services", href: "#states" },
-    { label: "Contact", href: "#" },
+    { label: "Contact", href: SCHEDULE_FORM_URL },
   ],
 } as const;

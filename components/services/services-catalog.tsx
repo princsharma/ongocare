@@ -1,4 +1,3 @@
-import Link from "next/link";
 import {
   Scale,
   Sparkles,
@@ -11,7 +10,7 @@ import {
   ArrowRight,
   type LucideIcon,
 } from "lucide-react";
-import { SERVICES } from "@/lib/constants";
+import { SERVICES, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 const icons: Record<string, LucideIcon> = {
   Scale,
@@ -62,13 +61,15 @@ export function ServicesCatalog() {
                   </div>
                   <div className="flex shrink-0 flex-col items-start gap-3 sm:items-end">
                     <span className="text-sm font-bold text-[#316fd4]">{service.price}</span>
-                    <Link
-                      href="/#consult"
+                    <a
+                      href={SCHEDULE_FORM_URL}
+                      target="_blank"
+                      rel="noopener noreferrer"
                       className="inline-flex items-center gap-1.5 rounded-full bg-[#316fd4] px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-[#316fd4]/30 transition-colors hover:bg-[#2859b8]"
                     >
                       {service.cta}
                       <ArrowRight size={14} />
-                    </Link>
+                    </a>
                   </div>
                 </div>
               </article>
@@ -78,12 +79,14 @@ export function ServicesCatalog() {
 
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4 rounded-2xl bg-[#e9f0ff] p-6">
           <p className="font-semibold text-[#132b6d]">Not sure which treatment fits you?</p>
-          <Link
-            href="/#consult"
+          <a
+            href={SCHEDULE_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="inline-flex items-center gap-2 rounded-full bg-[#316fd4] px-6 py-3 text-sm font-bold text-white shadow-md shadow-[#316fd4]/30 hover:bg-[#2859b8]"
           >
             Book a free consult — takes 5 min
-          </Link>
+          </a>
         </div>
       </div>
     </section>

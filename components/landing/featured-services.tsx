@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { ArrowRight } from "lucide-react";
-import { FEATURED_SERVICES } from "@/lib/constants";
+import { FEATURED_SERVICES, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 export function FeaturedServices() {
   const [hero, ...rest] = FEATURED_SERVICES;
@@ -26,10 +26,15 @@ export function FeaturedServices() {
               </p>
             )}
             <div style={{ marginTop: "1.5rem", display: "flex", flexWrap: "wrap", gap: "0.75rem" }}>
-              <Link href={hero.href} className="btn-cta">
+              <a
+                href={SCHEDULE_FORM_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-cta"
+              >
                 Get started — free consult
                 <ArrowRight size={18} />
-              </Link>
+              </a>
               <Link href={hero.href} className="btn-ghost">
                 Learn more
               </Link>

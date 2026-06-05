@@ -1,5 +1,4 @@
-import Link from "next/link";
-import { HOW_IT_WORKS } from "@/lib/constants";
+import { HOW_IT_WORKS, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 export function ServicesHowItWorks() {
   return (
@@ -30,12 +29,14 @@ export function ServicesHowItWorks() {
           ))}
         </div>
 
-        <Link
-          href="/#consult"
+        <a
+          href={SCHEDULE_FORM_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           className="mt-10 inline-flex rounded-full bg-[#316fd4] px-8 py-3.5 text-base font-bold text-white shadow-lg shadow-[#316fd4]/35 hover:bg-[#2859b8]"
         >
           Start with a free consult
-        </Link>
+        </a>
       </div>
     </section>
   );

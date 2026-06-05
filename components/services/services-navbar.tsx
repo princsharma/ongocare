@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
-import { NAV_LINKS } from "@/lib/constants";
+import { NAV_LINKS, SCHEDULE_FORM_URL } from "@/lib/constants";
 
 export function ServicesNavbar() {
   const [open, setOpen] = useState(false);
@@ -38,12 +38,14 @@ export function ServicesNavbar() {
           >
             Log in
           </Link>
-          <Link
-            href="/#consult"
+          <a
+            href={SCHEDULE_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="hidden rounded-full bg-[#316fd4] px-5 py-2.5 text-sm font-bold text-white shadow-md shadow-[#316fd4]/30 hover:bg-[#2859b8] sm:inline-flex"
           >
             Free consult
-          </Link>
+          </a>
           <button
             type="button"
             className="rounded-lg p-2 text-[#132b6d] lg:hidden"
@@ -67,13 +69,15 @@ export function ServicesNavbar() {
               {l.label}
             </Link>
           ))}
-          <Link
-            href="/#consult"
+          <a
+            href={SCHEDULE_FORM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
             className="mt-2 flex w-full justify-center rounded-full bg-[#316fd4] px-5 py-3 font-bold text-white"
             onClick={() => setOpen(false)}
           >
             Free consult
-          </Link>
+          </a>
         </nav>
       )}
     </header>
