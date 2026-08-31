@@ -18,7 +18,7 @@ const CONTACT_INFO = [
   {
     icon: MapPin,
     title: "Address",
-    detail: "123 Health Parkway, Suite 400, Austin, TX 78701",
+    detail: "8 THE GREEN, STE A DOVER DE 19901",
   },
   {
     icon: Clock,
