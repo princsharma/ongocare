@@ -1,5 +1,5 @@
 export const SCHEDULE_FORM_URL =
-  "https://ongoweightloss.com/weightloss-onboard/v ";
+  "https://ongoweightloss.com/weightloss-onboard/";
 
 export const NAV_LINKS = [
   { label: "Services", href: "/services" },
