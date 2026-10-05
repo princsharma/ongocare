@@ -1,5 +1,5 @@
 export const SCHEDULE_FORM_URL =
-  "https://ongocare.videovisitmd.com/f/vshop-schedule?straitTo=schedule";
+  "https://ongoweightloss.com/weightloss-onboard/v ";
 
 export const NAV_LINKS = [
   { label: "Services", href: "/services" },
